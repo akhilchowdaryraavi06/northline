@@ -1,0 +1,9 @@
+services:
+  northline:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - northline-data:/data
+volumes:
+  northline-data:
